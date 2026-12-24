@@ -2,10 +2,6 @@
 
 Kanban Task Management App is a web-based application for managing tasks using the Kanban method.
 
-## Demo
-
-You can view the live website [here](https://lextrnd.github.io/kanban-task-management-app/).
-
 ## Technologies Used
 
 - Next.js / React
@@ -49,4 +45,4 @@ If you would like to contribute to the development of this application, feel fre
 
 ## License
 
-This project is licensed under the [MIT License](https://github.com/LexTRND/kanban-task-management-app/blob/main/LICENSE).
+This project is licensed under the MIT License.
